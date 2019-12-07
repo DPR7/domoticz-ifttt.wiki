@@ -9,7 +9,7 @@ So the first step is to update _apt_ with ;
 * `sudo apt update`
 
 You should see something like this ;
-
+![](http://home.planet.nl/~loon0781/extra/pi1.jpg)
 
 The second step is to really install the apache2 server with ;
 * `sudo apt install apache2 -y`
