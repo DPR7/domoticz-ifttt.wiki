@@ -1,6 +1,14 @@
 Hi,
 
-There's an issue with transferring the php file to the //var/www/html directory ..
+I was trying to extent my Domoticz setup and found a php
+script that acts as an interface between Domoticz and IFTTT.
+In onder to get an active script it needs a webserver that
+includes php services. This is where Apache really started.
+
+So the first step is to install Apache on a PI ..
+
+
+
 
 This instruction was used : https://www.raspberrypi.org/forums/viewtopic.php?t=22068
 
