@@ -19,6 +19,8 @@ One can verify the installation by going to the directory that holds the main HT
 * `cd /var/www/html`
 * `ls -al`
 
+You should see something like this ;
+![](http://home.planet.nl/~loon0781/extra/pi2.jpg)
 
 This instruction was used : https://www.raspberrypi.org/forums/viewtopic.php?t=22068
 
