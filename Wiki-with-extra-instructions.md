@@ -13,6 +13,10 @@ So the first step is to update _apt_ with ;
 The second step is to really install the apache2 server with ;
 * `sudo apt install apache2 -y`
 
+One can verify the installation by going to the directory that holds the main HTML files that are going to be visable. So :
+
+* `cd /var/www/html
+ls -al`
 
 
 
