@@ -8,6 +8,7 @@ includes php services. This is where Apache really started.
 So the first step is to update _apt_ with ;
 * `sudo apt update`
 
+You should see something like this ;
 
 
 The second step is to really install the apache2 server with ;
