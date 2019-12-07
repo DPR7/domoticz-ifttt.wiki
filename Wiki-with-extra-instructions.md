@@ -11,7 +11,8 @@ So the first step is to update _apt_ with ;
 
 
 The second step is to really install the apache2 server with ;
-* 'sudo apt install apache2 -y'
+* `sudo apt install apache2 -y`
+
 
 
 
