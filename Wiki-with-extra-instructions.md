@@ -36,14 +36,14 @@ After that I used :
 
 The page that I used implied that I had access to the directory but I wasn't able to copy the script via the file-maneger. ( permission error )
 
-So the trick was to use the following commands ;
+So the trick was to use the following command ;
 * `sudo -s`
 
 You should see something like this ;
 ![](http://home.planet.nl/~loon0781/extra/pi5.jpg)
 
-This instruction was used : https://www.raspberrypi.org/forums/viewtopic.php?t=22068
+And ;
 
-So try
-* sudo -s
-* gksudo pcmanfm
+* `gksudo pcmanfm`
+
+
