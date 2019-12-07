@@ -24,7 +24,8 @@ You should see something like this ;
 
 The next steps are really about the problem that I had and it's about the access to the files in /var
 There is a text in the index file that point to this problem ;
-> By default, Debian does not allow access through the web browser to any file apart of those located in /var/www, public_html directories (when enabled) and /usr/share (for web applications).<
+> By default, Debian does not allow access through the web browser to any file apart of those located in /var/www, public_html directories (when enabled) and /usr/share (for web applications).
+
 
 This instruction was used : https://www.raspberrypi.org/forums/viewtopic.php?t=22068
 
