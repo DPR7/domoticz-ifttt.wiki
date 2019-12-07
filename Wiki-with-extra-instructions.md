@@ -46,4 +46,7 @@ And ;
 
 * `gksudo pcmanfm`
 
+This opens a different file-manager.
+
+
 
