@@ -32,6 +32,9 @@ So start by typing the next command :
 After that I used :
 * `sudo chown pi /var/www`
 
+The page that I used implied that I had access to the directory but I wasn't able to copy the script via the file-maneger. ( permission error )
+
+
 
 This instruction was used : https://www.raspberrypi.org/forums/viewtopic.php?t=22068
 
