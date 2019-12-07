@@ -29,6 +29,10 @@ There is a text in the index file that point to this problem ;
 So start by typing the next command :
 * `sudo chown pi: index.html`
 
+After that I used :
+* `sudo chown pi /var/www`
+
+
 This instruction was used : https://www.raspberrypi.org/forums/viewtopic.php?t=22068
 
 So try
