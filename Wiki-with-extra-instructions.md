@@ -47,10 +47,12 @@ And ;
 * `gksudo pcmanfm`
 
 This opens a different file-manager.
+And this enabled me to copy the modified script.
 
 After that I continued with the other php files 
 
-* 'sudo apt install php libapache2-mod-php -y`
+* `sudo apt install php libapache2-mod-php -y`
+
 
 
 
