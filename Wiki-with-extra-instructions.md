@@ -48,5 +48,10 @@ And ;
 
 This opens a different file-manager.
 
+After that I continued with the other php files 
+
+`* sudo apt install php libapache2-mod-php -y`
+
+
 
 
