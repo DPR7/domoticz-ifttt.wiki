@@ -40,7 +40,6 @@ So the trick was to use the following commands ;
 * `sudo -s`
 
 You should see something like this ;
-You should see something like this ;
 ![](http://home.planet.nl/~loon0781/extra/pi5.jpg)
 
 This instruction was used : https://www.raspberrypi.org/forums/viewtopic.php?t=22068
