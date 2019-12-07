@@ -5,10 +5,7 @@ script that acts as an interface between Domoticz and IFTTT.
 In onder to get an active script it needs a webserver that
 includes php services. This is where Apache really started.
 
-So the first step is to install Apache on a PI ..
-
-
-
+`So the first step is to update apt with :`.
 
 This instruction was used : https://www.raspberrypi.org/forums/viewtopic.php?t=22068
 
