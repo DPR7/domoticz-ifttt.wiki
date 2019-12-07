@@ -5,6 +5,8 @@ script that acts as an interface between Domoticz and IFTTT.
 In onder to get an active script it needs a webserver that
 includes php services. This is where Apache really started.
 
+![](https://hackster.imgix.net/uploads/attachments/1030767/_rZjhVrhP3C.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
+
 So the first step is to update _apt_ with ;
 * `sudo apt update`
 
