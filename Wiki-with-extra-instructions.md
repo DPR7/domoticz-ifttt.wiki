@@ -46,10 +46,13 @@ And ;
 
 * `gksudo pcmanfm`
 
-This opens a different file-manager.
-And this enabled me to copy the modified script.
+This opens a different file-maneger and that came be used to copy files later.
 
-After that I continued with the other php files 
+By default, Apache puts a HTML file in the previous mentioned web folder. This default web page is served at a certain IP number. You can find this IP by using the next command in host mode :
+
+* `ifconfig`
+
+After that I closed and restarted the command prompt and continued  with the other php files ;
 
 * `sudo apt install php libapache2-mod-php -y`
 
