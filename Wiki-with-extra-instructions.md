@@ -46,7 +46,7 @@ And ;
 
 * `gksudo pcmanfm`
 
-This opens a different file-maneger and that came be used to copy files later.
+This opens a different file-manager and that came be used to copy files later.
 
 > By default, Apache puts a HTML file in the previous mentioned web folder. This default web page is served at a certain IP number. 
 
