@@ -25,7 +25,7 @@ You should see something like this ;
 ![](http://home.planet.nl/~loon0781/extra/pi4.jpg)
 
 The next steps are really about the problem that I had and it's about the access to the files in /var
-There is a text in the index file that point to this problem ;
+There is a text in the index file that points to this problem ;
 > By default, Debian does not allow access through the web browser to any file apart of those located in /var/www, public_html directories (when enabled) and /usr/share (for web applications).
 
 So start by typing the next command :
