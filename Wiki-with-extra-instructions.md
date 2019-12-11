@@ -48,7 +48,9 @@ And ;
 
 This opens a different file-maneger and that came be used to copy files later.
 
-By default, Apache puts a HTML file in the previous mentioned web folder. This default web page is served at a certain IP number. You can find this IP by using the next command in root mode :
+> By default, Apache puts a HTML file in the previous mentioned web folder. This default web page is served at a certain IP number. 
+
+You can find this IP by using the next command in root mode :
 
 * `ifconfig`
 
