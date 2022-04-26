@@ -22,6 +22,7 @@ One can verify the installation by going to the directory that holds the main HT
 * `ls -al`
 
 You should see something like this ;
+
 ![](http://home.planet.nl/~loon0781/extra/pi4.jpg)
 
 The next steps are really about the problem that I had and it's about the access to the files in /var
