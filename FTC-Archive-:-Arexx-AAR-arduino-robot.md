@@ -29,6 +29,7 @@ Dank zij de 232 RL chip gaat dit goed in W10
 
  De volgende stap was het installeren van een geschikte IDE
 versie om de Atmel processer te benaderen.
+<br>
  Op de Arduino download [pagina](https://www.arduino.cc/en/software/OldSoftwareReleases) vond ik de klassieke 1.0.6 versie en die heb ik geinstalleerd.
 
 ![screen2](http://aquapoeder.nl/wp-content/uploads/screen2-1.jpg)
