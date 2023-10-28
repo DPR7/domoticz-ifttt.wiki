@@ -20,3 +20,15 @@ Als eerste even de inleiding uit de handleiding :
 > Robot. De AAR Robot lijkt erg op de ASURO maar is veel eenvoudiger
 > programmeerbaar dankzij de open source programmeertaal
 > Arduino.
+
+Als eerste ben ik begonnen met aansluiten van de Robot 
+zodat Windows de juiste USB driver kan installeren.
+Dank zij de 232 RL chip gaat dit goed in W10
+
+![windows 232 driver ](http://aquapoeder.nl/wp-content/uploads/driver1.jpg)
+
+ 
+
+
+
+om de USB driver te 
