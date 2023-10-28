@@ -27,8 +27,7 @@ Dank zij de 232 RL chip gaat dit goed in W10
 
 ![windows 232 driver ](http://aquapoeder.nl/wp-content/uploads/driver1.jpg)
 
- 
+ De volgende stap was het installeren van een geschikte IDE
+versie om de Atmel processer te benaderen.
+ Op de Arduino download pagina vond ik de klassieke 1.0.6 versie en dat heb ik geinstalleerd.
 
-
-
-om de USB driver te 
