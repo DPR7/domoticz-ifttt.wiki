@@ -33,5 +33,5 @@ versie om de Atmel processer te benaderen.
 
 ![screen2](http://aquapoeder.nl/wp-content/uploads/screen2-1.jpg)
 
-Hierna is het belangrijk om de juiste processor in te stellen onder ### Extra > ### Board
+Hierna is het belangrijk om de juiste processor in te stellen onder ## Extra > ## Board
 
