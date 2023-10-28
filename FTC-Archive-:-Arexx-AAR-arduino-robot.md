@@ -43,7 +43,9 @@ Nu we klaar zijn met de installatie, kunnen we verder met het eerste programma.
 Als je goed kijkt naar het schema, kun je zien dat er een LED is aangesloten op D8.<br>
 Het is mogelijk of het basis programma 'Blink' om te zetten naar D8.
 
-Kies daarvoor : **File** > **Examples** > 01.**Basics** > **Blink**
+Kies daarvoor : **File** > **Voorbeelden** > 01.**Basics** > **Blink**
+
+![screen4](http://aquapoeder.nl/wp-content/uploads/screen4.jpg)
 
 
 
