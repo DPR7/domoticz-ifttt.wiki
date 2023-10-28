@@ -21,7 +21,7 @@ Voor diegene die niet bekent zijn met processoren eerst even de inleiding uit de
 > programmeerbaar dankzij de open source programmeertaal
 > Arduino.
 
-Als eerste ben ik begonnen met aansluiten van de Robot 
+Een eerste stap is het aansluiten van de Robot 
 zodat Windows de juiste USB driver kan installeren.
 Dank zij de 232 RL chip gaat dit goed in W10
 
