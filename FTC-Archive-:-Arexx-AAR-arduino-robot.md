@@ -22,7 +22,7 @@ Voor diegene die niet bekent zijn met processoren eerst even de origine inleidin
 > Arduino.
 
 Een eerste stap is het aansluiten van de Robot 
-zodat Windows de juiste USB driver kan installeren.
+zodat Windows de juiste USB driver kan installeren.<br>
 Dank zij de 232 RL chip gaat dit goed in W10
 
 ![windows 232 driver ](http://aquapoeder.nl/wp-content/uploads/driver1.jpg)
