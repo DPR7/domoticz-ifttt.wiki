@@ -23,7 +23,6 @@ Voor diegene die niet bekent zijn met processoren eerst even de inleiding uit de
 
 Een eerste stap is het aansluiten van de Robot 
 zodat Windows de juiste USB driver kan installeren.
-
 Dank zij de 232 RL chip gaat dit goed in W10
 
 ![windows 232 driver ](http://aquapoeder.nl/wp-content/uploads/driver1.jpg)
