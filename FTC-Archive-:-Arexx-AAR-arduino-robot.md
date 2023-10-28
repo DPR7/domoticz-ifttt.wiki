@@ -34,7 +34,7 @@ versie om de Atmel processer te benaderen.
 ![screen2](http://aquapoeder.nl/wp-content/uploads/screen2-1.jpg)
 
 Ook is het belangrijk om de juiste processor in te stellen onder **Extra** > **Board** .<br>
-Volgens de handleiding zou het gaan om de Duemilanove ;
+Volgens de handleiding zou het gaan om de Duemilanove 328 ;
 
 ![](http://aquapoeder.nl/wp-content/uploads/screen3.jpg)
 
