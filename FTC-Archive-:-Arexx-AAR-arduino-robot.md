@@ -38,3 +38,12 @@ Volgens de handleiding zou het gaan om de Duemilanove w 328 AU ;
 
 ![](http://aquapoeder.nl/wp-content/uploads/screen3.jpg)
 
+Nu we klaar zijn met de installatie, kunnen we verder met het eerste programma.
+
+Als je goed kijkt naar het schema, kun je zien dat er een LED is aangesloten op D8.
+Het is mogelijk of het basis programma 'blink' om te zetten naar D8.
+
+Kies daarvoor : **File** > **Examples** > 01.**Basics** > **Blink**
+
+
+
