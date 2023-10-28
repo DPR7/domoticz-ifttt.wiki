@@ -1,0 +1,20 @@
+Dit is een pagina over mijn ervaringen met de Arexx robot
+
+Als eerste even de inleiding uit de handleiding : 
+
+   > Arduino is een open source single-board microcontroller en
+> ontworpen om elektronica en met name microprocessoren
+> toegankelijker te maken in verschillende projecten.
+> Een Arduino bord maakt gebruik van een Atmega processor.
+> Arduino is in eerste instantie bedoeld voor kunstenaars, ontwerpers,
+> hobbyisten en een ieder die geïntesseerd is om
+> interactieve objecten te creëren. De Arduino hardware bestaat
+> altijd uit een Atmel AVR processor met zowel digitale in- en
+> uitgangen en analoge ingangen. Hiermee kan het Arduino
+> bord signalen ontvangen van de omgeving en vervolgens kan
+> het daar weer op reageren.
+> In navolging van de AREXX ASURO robot, die programmeerbaar
+> is in de programmeertaal C is er nu de AREXX Arduino
+> Robot. De AAR Robot lijkt erg op de ASURO maar is veel eenvoudiger
+> programmeerbaar dankzij de open source programmeertaal
+> Arduino.
