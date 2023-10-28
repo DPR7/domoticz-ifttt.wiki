@@ -5,6 +5,7 @@ Als eerste even de inleiding uit de handleiding :
    > Arduino is een open source single-board microcontroller en
 > ontworpen om elektronica en met name microprocessoren
 > toegankelijker te maken in verschillende projecten.
+>
 > Een Arduino bord maakt gebruik van een Atmega processor.
 > Arduino is in eerste instantie bedoeld voor kunstenaars, ontwerpers,
 > hobbyisten en een ieder die geïntesseerd is om
@@ -13,6 +14,7 @@ Als eerste even de inleiding uit de handleiding :
 > uitgangen en analoge ingangen. Hiermee kan het Arduino
 > bord signalen ontvangen van de omgeving en vervolgens kan
 > het daar weer op reageren.
+>
 > In navolging van de AREXX ASURO robot, die programmeerbaar
 > is in de programmeertaal C is er nu de AREXX Arduino
 > Robot. De AAR Robot lijkt erg op de ASURO maar is veel eenvoudiger
