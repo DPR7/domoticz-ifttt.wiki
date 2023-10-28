@@ -1,6 +1,6 @@
 Dit is een pagina over mijn ervaringen met de Arexx robot
 
-Voor diegene die niet bekent zijn met processoren eerst even de origine inleiding  : 
+Voor diegene die niet bekend zijn met processoren eerst even de origine inleiding  : 
 
    > Arduino is een open source single-board microcontroller en
 > ontworpen om elektronica en met name microprocessoren
