@@ -31,3 +31,5 @@ Dank zij de 232 RL chip gaat dit goed in W10
 versie om de Atmel processer te benaderen.
  Op de Arduino download [pagina](https://www.arduino.cc/en/software/OldSoftwareReleases) vond ik de klassieke 1.0.6 versie en die heb ik geinstalleerd.
 
+![screen2](http://aquapoeder.nl/wp-content/uploads/screen2-1.jpg)
+
