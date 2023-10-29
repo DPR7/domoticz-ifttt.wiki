@@ -36,6 +36,7 @@ versie om de Atmel processer te benaderen.
 
 Na de installatie is het belangrijk om de juiste COM port in te stellen onder **Extra** > **Seriale poort** . <br>
 
+![](http://aquapoeder.nl/wp-content/uploads/screen5.jpg)
 
 Daar naast moet je de juiste processor in te stellen onder **Extra** > **Board** .<br>
 Volgens de handleiding zou het gaan om de Duemilanove w 328 AU ;
