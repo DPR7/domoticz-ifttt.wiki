@@ -46,7 +46,7 @@ Volgens de handleiding zou het gaan om de Duemilanove w 328 AU ;
 Nu we klaar zijn met de installatie, kunnen we verder met het eerste programma.
 
 Als je goed kijkt naar het schema, kun je zien dat er een LED is aangesloten op D8.<br>
-Het is mogelijk of het basis programma 'Blink' om te zetten naar D8.
+Het is mogelijk om het basis programma 'Blink' om te zetten naar D8.
 
 Kies daarvoor : **Bestand** > **Voorbeelden** > 01.**Basics** > **Blink**
 
