@@ -34,7 +34,7 @@ versie om de Atmel processer te benaderen.
 
 ![screen2](http://aquapoeder.nl/wp-content/uploads/screen2-1.jpg)
 
-Na de installatie is het belangrijk om de juiste COM port in te stellen onder **Extra** > **Port** . <br>
+Na de installatie is het belangrijk om de juiste COM port in te stellen onder **Extra** > **Seriale poort** . <br>
 
 
 Daar naast moet je de juiste processor in te stellen onder **Extra** > **Board** .<br>
