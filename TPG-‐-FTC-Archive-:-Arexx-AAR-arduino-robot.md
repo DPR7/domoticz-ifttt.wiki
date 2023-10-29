@@ -53,7 +53,7 @@ Kies daarvoor : **Bestand** > **Voorbeelden** > 01.**Basics** > **Blink**
 ![screen4](http://aquapoeder.nl/wp-content/uploads/screen4.jpg)
 
 In het programma zetten we 3 waardes over naar 8 ;
-`
+<code>
 // the setup function runs once when you press reset or power the board
 void setup() {
   // initialize digital pin 13 as an output.
@@ -67,7 +67,7 @@ void loop() {
   digitalWrite(8, LOW);    // turn the LED off by making the voltage LOW
   delay(1000);              // wait for a second
 }
-`
+</code>
 
 
 
