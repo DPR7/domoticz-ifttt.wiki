@@ -52,14 +52,13 @@ Kies daarvoor : **Bestand** > **Voorbeelden** > 01.**Basics** > **Blink**
 
 ![screen4](http://aquapoeder.nl/wp-content/uploads/screen4.jpg)
 
-In het programma zetten we 3 waardes over naar 8 ;
+In het programma zetten we 3 waardes over naar 8 ;<br>
 <code>
 // the setup function runs once when you press reset or power the board
 void setup() {
   // initialize digital pin 13 as an output.
   pinMode(8, OUTPUT);
 }
-
 // the loop function runs over and over again forever
 void loop() {
   digitalWrite(8, HIGH);   // turn the LED on (HIGH is the voltage level)
