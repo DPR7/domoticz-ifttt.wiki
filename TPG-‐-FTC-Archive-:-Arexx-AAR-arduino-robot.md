@@ -68,6 +68,6 @@ void loop() {
 }
 <br></code>
 
-Sla het programma op via **File** en **Save as** .
+Sla het programma op via **Bestand** en **Save as** .
 
 
