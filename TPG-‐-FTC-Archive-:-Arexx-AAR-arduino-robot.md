@@ -68,5 +68,6 @@ void loop() {
 }
 <br></code>
 
+Gebruik **selecteren** , **CRTL+C** ( copy ) en **CTRL+V** ( paste ) om de tekst te copieren naar het Adruino programma.
 
 
