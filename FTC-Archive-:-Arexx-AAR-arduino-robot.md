@@ -75,7 +75,7 @@ Je kunt het programma nu naar het robot board versturen ( uploaden ) met **Besta
 ![screen 6](http://aquapoeder.nl/wp-content/uploads/screen6.jpg)
 
 Tijdens het uploaden knipperen er verschillende LEDjes op het board en daarna start het programma automatisch.<br>
-Als het goed is, knippert er nu midden op het board een blauwe LED
+Als het goed is, knippert er nu midden op het board een blauwe LED.
 
 Een ander onderdeel van het board dat we kunnen testen zijn de Wiel-sensoren.
 Deze worden actief als er licht valt door de gaatjes in de tandwielen die deel uit maken van het aandrijfmechanisme.<br>
