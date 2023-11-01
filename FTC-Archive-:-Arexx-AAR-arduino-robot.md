@@ -82,8 +82,8 @@ In de onderstaande tekening kun je zien hoe de schakeling is opgebouwd ;
 
 ![schema 1](http://aquapoeder.nl/wp-content/uploads/schema1.jpg)
 
-De aansluiting WS_LEFT is verbonden met pin D3 van de microprocessor.
-We kunnen deze uitlezen door een kleine aanpassing aan het basis programma **DigitalReadSerial** .
+De aansluiting WS_LEFT is verbonden met pin D3 van de microprocessor.<br>
+We kunnen deze uitlezen door een kleine aanpassing aan het basis programma **DigitalReadSerial** .<br>
 Je vind dit onder **Bestand** > **Voorbeelden** > **01.Basics** > **DigitalReadSerial**
 
 
