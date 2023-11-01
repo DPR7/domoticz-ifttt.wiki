@@ -77,10 +77,13 @@ Je kunt het programma nu naar het robot board versturen ( uploaden ) met **Besta
 Tijdens het uploaden knipperen er verschillende LEDjes op het board en daarna start het programma automatisch.
 
 Een ander onderdeel van het board dat we kunnen testen zijn de Wiel-sensoren.
-Deze worden actief als er licht valt door de gaatjes van de tandwielen die deel uit maken van het aandrijfmechanisme.<br>
+Deze worden actief als er licht valt door de gaatjes in de tandwielen die deel uit maken van het aandrijfmechanisme.<br>
 In de onderstaande tekening kun je zien hoe de schakeling is opgebouwd ;
 
 ![schema 1](http://aquapoeder.nl/wp-content/uploads/schema1.jpg)
+
+De aansluiting WS_LEFT is verbonden met pin D3 van de microprocessor.
+
 
 
 
