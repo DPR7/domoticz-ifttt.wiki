@@ -45,6 +45,8 @@ Volgens de handleiding zou het gaan om de Duemilanove w 328 AU ;
 
 Nu we klaar zijn met de installatie, kunnen we verder met het eerste programma.
 
+### Eerste programma
+
 Als je goed kijkt naar het schema, kun je zien dat er een LED is aangesloten op D8.<br>
 Het is mogelijk om het basis programma 'Blink' om te zetten naar D8.
 
@@ -76,6 +78,8 @@ Je kunt het programma nu naar het robot board versturen ( uploaden ) met **Besta
 
 Tijdens het uploaden knipperen er verschillende LEDjes op het board en daarna start het programma automatisch.<br>
 Als het goed is, knippert er nu midden op het board een blauwe LED.
+
+### Tweede programma
 
 Een ander onderdeel van het board dat we kunnen testen zijn de Wiel-sensoren.
 Deze worden actief als er licht valt door de gaatjes in de tandwielen die deel uit maken van het aandrijfmechanisme.<br>
