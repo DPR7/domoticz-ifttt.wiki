@@ -68,6 +68,12 @@ void loop() {
 }
 <br></code>
 
-Sla het programma op via **Bestand** en **Opslaan as** .
+Sla het programma op via **Bestand** en **Opslaan als** .
+
+Je kunt het programma nu naar het robot board versturen ( uploaden ) met **Bestand** > **uploaden** of het **pijltje** icon
+
+![screen 6](http://aquapoeder.nl/wp-content/uploads/screen6.jpg)
+
+
 
 
