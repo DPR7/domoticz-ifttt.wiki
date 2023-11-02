@@ -113,9 +113,12 @@ void loop() {
   Serial.println(buttonState);
   delay(10);        // delay in between reads for stability
 }
-<code>
-In het programma zetten we de waarde 2 over naar 3 zoals in de bovenstaande tekst ;<br>
+</code>
+In het programma zetten we de waarde 2 over naar 3 zoals in de bovenstaande tekst.
 
+Sla het programma op via **Bestand** en **Opslaan als** .
+
+Upload het programma nu naar het robot board met **Bestand** > **Uploaden** of het **pijltje** icon.
 
 
 
