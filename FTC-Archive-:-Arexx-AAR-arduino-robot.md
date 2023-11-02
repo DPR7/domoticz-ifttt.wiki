@@ -94,13 +94,11 @@ Je vind dit onder **Bestand** > **Voorbeelden** > **01.Basics** > **DigitalReadS
 <code>/*
   DigitalReadSerial
  Reads a digital input on pin 3, prints the result to the serial monitor 
- 
- This example code is in the public domain.
+  This example code is in the public domain.
  */
 
 // digital pin 3 has a pushbutton attached to it. Give it a name:
 int pushButton = 3;
-
 // the setup routine runs once when you press reset:
 void setup() {
   // initialize serial communication at 9600 bits per second:
