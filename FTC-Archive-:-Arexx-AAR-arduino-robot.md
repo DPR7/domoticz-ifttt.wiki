@@ -121,6 +121,12 @@ Sla het programma op via **Bestand** en **Opslaan als** .
 
 Upload het programma nu naar het robot board met **Bestand** > **Uploaden** of het **pijltje** icon.
 
+Start de Seriële monitor via **Extra** en **Seriële-monitor** .
+
+![screen 7](http://aquapoeder.nl/wp-content/uploads/screen7.jpg)
+
+Draai nu rustig aan het linker wiel.
+Op het moment dat de sensor actief wordt, brandt er een rode LED en veranderd de waarde in de monitor van 0 naar 1.
 
 
 
