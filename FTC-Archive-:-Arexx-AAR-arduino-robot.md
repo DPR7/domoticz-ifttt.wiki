@@ -114,6 +114,7 @@ void loop() {
   delay(10);        // delay in between reads for stability
 }
 </code>
+
 In het programma zetten we de waarde 2 over naar 3 zoals in de bovenstaande tekst.
 
 Sla het programma op via **Bestand** en **Opslaan als** .
