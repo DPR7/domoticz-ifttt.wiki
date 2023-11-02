@@ -96,7 +96,6 @@ Je vind dit onder **Bestand** > **Voorbeelden** > **01.Basics** > **DigitalReadS
  Reads a digital input on pin 3, prints the result to the serial monitor 
   This example code is in the public domain.
  */<br>
-
 // digital pin 3 has a pushbutton attached to it. Give it a name:<br>
 int pushButton = 3;
 // the setup routine runs once when you press reset:<br>
@@ -106,7 +105,6 @@ void setup() {
   // make the pushbutton's pin an input:
   pinMode(pushButton, INPUT);
 }
-
 // the loop routine runs over and over again forever:
 void loop() {
   // read the input pin:
