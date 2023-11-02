@@ -91,7 +91,7 @@ De aansluiting WS_LEFT is verbonden met pin D3 van de microprocessor.<br>
 We kunnen deze uitlezen door een kleine aanpassing aan het basis programma **DigitalReadSerial** .<br>
 Je vind dit onder **Bestand** > **Voorbeelden** > **01.Basics** > **DigitalReadSerial**
 
-`/*
+<code>/*
   DigitalReadSerial
  Reads a digital input on pin 3, prints the result to the serial monitor 
  
@@ -117,7 +117,8 @@ void loop() {
   Serial.println(buttonState);
   delay(10);        // delay in between reads for stability
 }
-`
+<code>
+In het programma zetten we de waarde 2 over naar 3 zoals in de bovenstaande tekst ;<br>
 
 
 
