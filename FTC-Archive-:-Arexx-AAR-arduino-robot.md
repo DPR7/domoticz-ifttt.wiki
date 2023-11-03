@@ -96,8 +96,8 @@ Je vind dit onder **Bestand** > **Voorbeelden** > **01.Basics** > **DigitalReadS
  Reads a digital input on pin 3, prints the result to the serial monitor 
   This example code is in the public domain.
  */<br>
-// digital pin 3 has a pushbutton attached to it. Give it a name:<br>
-int pushButton = 3;
+// digital pin **3** has a pushbutton attached to it. Give it a name:<br>
+int pushButton = **3**;
 // the setup routine runs once when you press reset:<br>
 void setup() {
   // initialize serial communication at 9600 bits per second:
@@ -127,6 +127,9 @@ Start de Seriële monitor via **Extra** en **Seriële-monitor** .
 
 Draai nu rustig aan het linker wiel.
 Op het moment dat de sensor actief wordt, brandt er een rode LED en veranderd de waarde in de monitor van 0 naar 1.
+
+Het zelfde programma kan ook gebruikt worden om de rechter Wiel-sensor te testen.
+Verander in het programma de 3 terug in een 2 en herhaal de vervolgstappen.
 
 
 
