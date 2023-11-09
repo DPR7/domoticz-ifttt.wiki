@@ -136,7 +136,7 @@ Verander in het programma de 3 terug in een 2 en herhaal de vervolgstappen.
 Een ander onderdeel van het board dat we kunnen testen is de lijnvolg-schakeling.
 Deze bevind zich aan de voorzijde van de print en bestaat uit een rode LED met
 links en rechts daarvan een lichtgevoelige sensor. Deze sensoren kunnen gebruikt
-worden om de hoeveelheid gereflecteerd rood licht te bepalen.
+worden om de hoeveelheid gereflecteerd rood licht te bepalen.<br>
 In het onderstaande schema kun je terug zien hoe de schakeling is opgebouwd ;
 ![Schema 2](http://aquapoeder.nl/wp-content/uploads/schema2.jpg)
 
