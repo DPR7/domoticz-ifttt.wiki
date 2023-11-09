@@ -159,6 +159,9 @@ void loop() {
   delay(1000);              // wait for a second
 }<br>
 </code>
+Sla het programma op via **Bestand** en **Opslaan als** .
+
+Upload het programma nu naar het robot board met **Bestand > Uploaden** of het pijltje icon.
 
 
 
