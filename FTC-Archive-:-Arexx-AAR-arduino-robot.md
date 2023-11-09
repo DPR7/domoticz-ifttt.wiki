@@ -138,6 +138,7 @@ Deze bevind zich aan de voorzijde van de print en bestaat uit een rode LED met
 links en rechts daarvan een lichtgevoelige sensor. Deze sensoren kunnen gebruikt
 worden om de hoeveelheid gereflecteerd rood licht te bepalen.
 In het onderstaande schema kun je terug zien hoe de schakeling is opgebouwd ;
+![Schema 2](http://aquapoeder.nl/wp-content/uploads/schema2.jpg)
 
 
 
