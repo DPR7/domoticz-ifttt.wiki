@@ -32,16 +32,16 @@ versie om de Atmel processer te benaderen.
 <br>
  Op de Arduino download [pagina](https://www.arduino.cc/en/software/OldSoftwareReleases) vond ik de klassieke 1.0.6 versie en die heb ik geinstalleerd.
 
-![screen2](http://aquapoeder.nl/wp-content/uploads/screen2-1.jpg)
+![screen2](http://aquapoeder.nl/wp-content/uploads/2023/11/screen2.jpg)
 
 Na de installatie is het belangrijk om de juiste COM port in te stellen onder **Extra** > **Seriale poort** . <br>
 
-![](http://aquapoeder.nl/wp-content/uploads/screen5.jpg)
+![](http://aquapoeder.nl/wp-content/uploads/2023/11/screen5.jpg)
 
 Daar naast moet je de juiste processor in te stellen onder **Extra** > **Board** .<br>
 Volgens de handleiding zou het gaan om de Duemilanove w 328 AU ;
 
-![](http://aquapoeder.nl/wp-content/uploads/screen3.jpg)
+![](http://aquapoeder.nl/wp-content/uploads/2023/11/screen3.jpg)
 
 Nu we klaar zijn met de installatie, kunnen we verder met het eerste programma.
 
