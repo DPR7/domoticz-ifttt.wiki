@@ -131,5 +131,14 @@ Op het moment dat de sensor actief wordt, brandt er een rode LED en veranderd de
 Het zelfde programma kan ook gebruikt worden om de rechter Wiel-sensor te testen.
 Verander in het programma de 3 terug in een 2 en herhaal de vervolgstappen.
 
+### Derde onderdeel
+
+Een ander onderdeel van het board dat we kunnen testen is de lijnvolg-schakeling.
+Deze bevind zich aan de voorzijde van de print en bestaat uit een rode LED met
+links en rechts daarvan een lichtgevoelige sensor. Deze sensoren kunnen gebruikt
+worden om de hoeveelheid gereflecteerd rood licht te bepalen.
+In het onderstaande schema kun je terug zien hoe de schakeling is opgebouwd ;
+
+
 
 
