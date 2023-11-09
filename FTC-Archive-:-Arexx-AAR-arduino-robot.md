@@ -138,7 +138,9 @@ Deze bevind zich aan de voorzijde van de print en bestaat uit een rode LED met
 links en rechts daarvan een lichtgevoelige sensor. Deze sensoren kunnen gebruikt
 worden om de hoeveelheid gereflecteerd rood licht te bepalen.<br>
 In het onderstaande schema kun je terug zien hoe de schakeling is opgebouwd ;<br>
+
 ![Schema 2](http://aquapoeder.nl/wp-content/uploads/schema2.jpg)
+
 De aansluiting LED_LS is verbonden met pin D7 van de microprocessor.<br>
 We kunnen de rode LED testen door het eerder gebruikte programma Blink
 aan te passen zodat het pin 7 hoog ( HIGH ) of laag ( LOW ) te maken.
