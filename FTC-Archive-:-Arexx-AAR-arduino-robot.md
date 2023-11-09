@@ -47,8 +47,8 @@ Nu we klaar zijn met de installatie, kunnen we verder met het eerste programma.
 
 ### Eerste programma
 
-Als je goed kijkt naar het schema, kun je zien dat er een LED is aangesloten op D8.<br>
-Het is mogelijk om het basis programma 'Blink' om te zetten naar D8.
+Als je goed kijkt naar het schema, kun je zien dat er een LED is aangesloten op **D8**.<br>
+Het is mogelijk om het basis programma 'Blink' om te zetten naar **D8**.
 
 Kies daarvoor : **Bestand** > **Voorbeelden** > 01.**Basics** > **Blink**
 
@@ -87,13 +87,13 @@ In de onderstaande tekening kun je zien hoe de schakeling is opgebouwd ;
 
 ![schema 1](http://aquapoeder.nl/wp-content/uploads/2023/11/schema1.jpg)
 
-De aansluiting WS_LEFT is verbonden met pin D3 van de microprocessor.<br>
+De aansluiting **WS_LEFT** is verbonden met pin **D3** van de microprocessor.<br>
 We kunnen deze uitlezen door een kleine aanpassing aan het basis programma **DigitalReadSerial** .<br>
 Je vind dit onder **Bestand** > **Voorbeelden** > **01.Basics** > **DigitalReadSerial**
 
 <code>/*
   DigitalReadSerial
- Reads a digital input on pin 3, prints the result to the serial monitor 
+ Reads a digital input on pin **3**, prints the result to the serial monitor 
   This example code is in the public domain.
  */<br>
 // digital pin **3** has a pushbutton attached to it. Give it a name:<br>
@@ -115,7 +115,7 @@ void loop() {
 }
 </code>
 
-In het programma zetten we de waarde 2 over naar 3 zoals in de bovenstaande tekst.
+In het programma zetten we de waarde 2 over naar **3** zoals in de bovenstaande tekst.
 
 Sla het programma op via **Bestand** en **Opslaan als** .
 
@@ -141,10 +141,24 @@ In het onderstaande schema kun je terug zien hoe de schakeling is opgebouwd ;<br
 <br>
 ![Schema 2](http://aquapoeder.nl/wp-content/uploads/schema2.jpg)
 <br>
-De aansluiting LED_LS is verbonden met pin D7 van de microprocessor.<br>
+De aansluiting **LED_LS** is verbonden met pin **D7** van de microprocessor.<br>
 We kunnen de rode LED testen door het eerder gebruikte programma Blink
 aan te passen zodat het pin 7 hoog ( HIGH ) of laag ( LOW ) te maken.
+Het programma komt er dan zo uit te zien ;<br>
+<code>
+// the setup function runs once when you press reset or power the board
+void setup() {
+  // initialize digital pin 7 as an output.
+  pinMode(7, OUTPUT);
+}
 
+// the loop function runs over and over again forever
+void loop() {
+  digitalWrite(7, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(1000);              // wait for a second
+  digitalWrite(7, LOW);    // turn the LED off by making the voltage LOW
+  delay(1000);              // wait for a second
+}</code>
 
 
 
