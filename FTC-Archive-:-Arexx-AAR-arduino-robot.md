@@ -25,7 +25,7 @@ Een eerste stap is het aansluiten van de Robot
 zodat Windows de juiste USB driver kan installeren.<br>
 Dank zij de 232 RL chip gaat dit goed in W10
 
-![windows 232 driver ](http://aquapoeder.nl/wp-content/uploads/driver1.jpg)
+![windows 232 driver ](http://aquapoeder.nl/wp-content/uploads/2023/11/driver1.jpg)
 
  De volgende stap was het installeren van een geschikte IDE
 versie om de Atmel processer te benaderen.
