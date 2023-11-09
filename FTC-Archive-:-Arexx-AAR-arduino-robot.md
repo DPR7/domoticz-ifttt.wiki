@@ -52,7 +52,7 @@ Het is mogelijk om het basis programma 'Blink' om te zetten naar D8.
 
 Kies daarvoor : **Bestand** > **Voorbeelden** > 01.**Basics** > **Blink**
 
-![screen4](http://aquapoeder.nl/wp-content/uploads/screen4.jpg)
+![screen4](http://aquapoeder.nl/wp-content/uploads/2023/11/screen4.jpg)
 
 In het programma zetten we 3 waardes over naar 8 ;<br>
 <code>
@@ -74,7 +74,7 @@ Sla het programma op via **Bestand** en **Opslaan als** .
 
 Je kunt het programma nu naar het robot board versturen ( uploaden ) met **Bestand** > **Uploaden** of het **pijltje** icon.
 
-![screen 6](http://aquapoeder.nl/wp-content/uploads/screen6.jpg)
+![screen 6](http://aquapoeder.nl/wp-content/uploads/2023/11/screen6.jpg)
 
 Tijdens het uploaden knipperen er verschillende LEDjes op het board en daarna start het programma automatisch.<br>
 Als het goed is, knippert er nu midden op het board een blauwe LED.
@@ -85,7 +85,7 @@ Een ander onderdeel van het board dat we kunnen testen zijn de Wiel-sensoren.
 Deze worden actief als er licht valt door de gaatjes in de tandwielen die deel uit maken van het aandrijfmechanisme.<br>
 In de onderstaande tekening kun je zien hoe de schakeling is opgebouwd ;
 
-![schema 1](http://aquapoeder.nl/wp-content/uploads/schema1.jpg)
+![schema 1](http://aquapoeder.nl/wp-content/uploads/2023/11/schema1.jpg)
 
 De aansluiting WS_LEFT is verbonden met pin D3 van de microprocessor.<br>
 We kunnen deze uitlezen door een kleine aanpassing aan het basis programma **DigitalReadSerial** .<br>
@@ -123,7 +123,7 @@ Upload het programma nu naar het robot board met **Bestand** > **Uploaden** of h
 
 Start de Seriële monitor via **Extra** en **Seriële-monitor** .
 
-![screen 7](http://aquapoeder.nl/wp-content/uploads/screen7.jpg)
+![screen 7](http://aquapoeder.nl/wp-content/uploads/2023/11/screen7.jpg)
 
 Draai nu rustig aan het linker wiel.
 Op het moment dat de sensor actief wordt, brandt er een rode LED en veranderd de waarde in de monitor van 0 naar 1.
