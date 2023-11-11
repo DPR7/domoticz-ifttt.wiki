@@ -171,10 +171,8 @@ We kunnen deze uitlezen door het vorige programma te combineren met het basis pr
 void setup() {
   // initialize serial communication at 9600 bits per second:
   Serial.begin(9600);
-  pinMode(7, OUTPUT);
-  
+  pinMode(7, OUTPUT);  
 }
-
 void loop() {
   digitalWrite(7, HIGH);
   
