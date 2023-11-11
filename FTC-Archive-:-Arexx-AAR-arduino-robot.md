@@ -163,6 +163,34 @@ Sla het programma op via **Bestand** en **Opslaan als** .
 
 Upload het programma nu naar het robot board met **Bestand > Uploaden** of het pijltje icon.
 
+Een ander deel van deze schakeling kunnen we testen door het uitlezen van de lichtsensoren.
+De aansluiting van linker sensor ( LIJN_SEN1 ) is verbonden met pin A6 van de microprocessor.
+We kunnen deze uitlezen door het vorige programma te combineren met het basis programma 'AnalogReadSerial'
+<code>
+// the setup routine runs once when you press reset:
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+  pinMode(7, OUTPUT);
+  
+}
+
+// the loop routine runs over and over again forever:
+void loop() {
+  digitalWrite(7, HIGH);
+  
+  // read the input on analog pin 0:
+  int sensorValue = analogRead(A6);
+  
+  // print out the value you read:
+  Serial.println(sensorValue);
+  delay(10);        // delay in between reads for stability
+}
+</code>
+
+
+
+
 
 
 
