@@ -165,7 +165,7 @@ Upload het programma nu naar het robot board met **Bestand > Uploaden** of het p
 
 Een ander deel van deze schakeling kunnen we testen door het uitlezen van de lichtsensoren.<br>
 De aansluiting van linker sensor ( LIJN_SEN1 ) is verbonden met pin A6 van de microprocessor.<br>
-We kunnen deze uitlezen door het vorige programma te combineren met het basis programma 'AnalogReadSerial' ;<br>
+We kunnen deze uitlezen door het vorige programma te combineren met het basis programma '**AnalogReadSerial**' ;<br>
 <code>
 // the setup routine runs once when you press reset:
 void setup() {
@@ -185,7 +185,7 @@ void loop() {
 
 Sla het programma op via Bestand en Opslaan als 'Arexx_line_drive1'
 
-Upload het programma nu naar het robot board met Bestand > Uploaden of het pijltje icon.<br>
+Upload het programma nu naar het robot board met **Bestand** > **Uploaden** of het pijltje icon.<br>
 Om de waarde uit te lezen, dien je de Seriële monitor te starten.
 
 
