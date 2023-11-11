@@ -2,7 +2,7 @@
 
 Voor diegene die niet bekend zijn met processoren eerst even de origine inleiding  : 
 
-   > Arduino is een open source single-board microcontroller en
+   > Arduino is een open source singleboard microcontroller en
 > ontworpen om elektronica en met name microprocessoren
 > toegankelijker te maken in verschillende projecten.
 >
@@ -23,18 +23,18 @@ Voor diegene die niet bekend zijn met processoren eerst even de origine inleidin
 
 Een eerste stap is het aansluiten van de Robot 
 zodat Windows de juiste USB driver kan installeren.<br>
-Dank zij de 232 RL chip gaat dit goed in W10
+Dank zij de 232 RL chip gaat dat goed in W10
 
 ![windows 232 driver ](http://aquapoeder.nl/wp-content/uploads/2023/11/driver1.jpg)
 
  De volgende stap was het installeren van een geschikte IDE
-versie om de Atmel processer te benaderen.
+versie om de Atmel processor te benaderen.
 <br>
- Op de Arduino download [pagina](https://www.arduino.cc/en/software/OldSoftwareReleases) vond ik de klassieke 1.0.6 versie en die heb ik geinstalleerd.
+ Op de Arduino download [pagina](https://www.arduino.cc/en/software/OldSoftwareReleases) vond ik de klassieke 1.0.6 versie en die heb ik geïnstalleerd.
 
 ![screen2](http://aquapoeder.nl/wp-content/uploads/2023/11/screen2.jpg)
 
-Na de installatie is het belangrijk om de juiste COM port in te stellen onder **Extra** > **Seriale poort** . <br>
+Na de installatie is het belangrijk om de juiste COM port in te stellen onder **Extra** > **Seriële poort** . <br>
 
 ![](http://aquapoeder.nl/wp-content/uploads/2023/11/screen5.jpg)
 
@@ -81,7 +81,7 @@ Als het goed is, knippert er nu midden op het board een blauwe LED.
 
 ### Tweede programma
 
-Een ander onderdeel van het board dat we kunnen testen zijn de Wiel-sensoren.
+Een ander onderdeel van het board dat we kunnen testen zijn de Wielsensoren.
 Deze worden actief als er licht valt door de gaatjes in de tandwielen die deel uit maken van het aandrijfmechanisme.<br>
 In de onderstaande tekening kun je zien hoe de schakeling is opgebouwd ;
 
