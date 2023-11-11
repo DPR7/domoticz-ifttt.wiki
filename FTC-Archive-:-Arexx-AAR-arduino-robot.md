@@ -187,6 +187,7 @@ Sla het programma op via Bestand en Opslaan als 'Arexx_line_drive1'
 
 Upload het programma nu naar het robot board met **Bestand** > **Uploaden** of het pijltje icon.<br>
 Om de waarde uit te lezen, dien je de Seriële monitor te starten.
+Door onder de sensor een blaadje met daarop een lijn heen en weer te bewegen, kun je de waarde beïnvloeden.
 
 
 
