@@ -123,7 +123,7 @@ Upload het programma nu naar het robot board met **Bestand** > **Uploaden** of h
 
 Start de Seriële monitor via **Extra** en **Seriële-monitor** .
 
-![screen 7](http://aquapoeder.nl/wp-content/uploads/2023/11/screen7.jpg)
+![screen 7](http://aquapoeder.nl/wp-content/uploads/screen7.jpg)
 
 Draai nu rustig aan het linker wiel.
 Op het moment dat de sensor actief wordt, brandt er een rode LED en veranderd de waarde in de monitor van 0 naar 1.
@@ -188,9 +188,4 @@ Sla het programma op via **Bestand** en **Opslaan** als 'Arexx_line_drive1'
 Upload het programma nu naar het robot board met **Bestand** > **Uploaden** of het pijltje icon.<br>
 Om de waarde uit te lezen, dien je de Seriële monitor te starten.
 Door onder de sensor een blaadje met daarop een lijn heen en weer te bewegen, kun je de waarde beïnvloeden.
-
-
-
-
-
 
