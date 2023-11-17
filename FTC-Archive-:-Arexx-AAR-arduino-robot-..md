@@ -32,7 +32,7 @@ versie om de Atmel processor te benaderen.
 <br>
  Op de Arduino download [pagina](https://www.arduino.cc/en/software/OldSoftwareReleases) vond ik de klassieke 1.0.6 versie en die heb ik geïnstalleerd.
 
-![screen2](http://aquapoeder.nl/wp-content/uploads/2023/11/screen2.jpg)
+![screen2](http://aquapoeder.nl/wp-content/uploads/screen2.jpg)
 
 Na de installatie is het belangrijk om de juiste COM port in te stellen onder **Extra** > **Seriële poort** . <br>
 
