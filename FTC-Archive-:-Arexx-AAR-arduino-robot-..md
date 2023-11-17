@@ -36,12 +36,12 @@ versie om de Atmel processor te benaderen.
 
 Na de installatie is het belangrijk om de juiste COM port in te stellen onder **Extra** > **Seriële poort** . <br>
 
-![](http://aquapoeder.nl/wp-content/uploads/2023/11/screen5.jpg)
+![](http://aquapoeder.nl/wp-content/uploads/screen5.jpg)
 
 Daar naast moet je de juiste processor in te stellen onder **Extra** > **Board** .<br>
 Volgens de handleiding zou het gaan om de Duemilanove w 328 AU ;
 
-![](http://aquapoeder.nl/wp-content/uploads/2023/11/screen3.jpg)
+![](http://aquapoeder.nl/wp-content/uploads/screen3.jpg)
 
 Nu we klaar zijn met de installatie, kunnen we verder met het eerste programma.
 
@@ -52,7 +52,7 @@ Het is mogelijk om het basis programma 'Blink' om te zetten naar **D8**.
 
 Kies daarvoor : **Bestand** > **Voorbeelden** > 01.**Basics** > **Blink**
 
-![screen4](http://aquapoeder.nl/wp-content/uploads/2023/11/screen4.jpg)
+![screen4](http://aquapoeder.nl/wp-content/uploads/screen4.jpg)
 
 In het programma zetten we 3 waardes over naar 8 ;<br>
 <code>
@@ -74,7 +74,7 @@ Sla het programma op via **Bestand** en **Opslaan als** .
 
 Je kunt het programma nu naar het robot board versturen ( uploaden ) met **Bestand** > **Uploaden** of het **pijltje** icon.
 
-![screen 6](http://aquapoeder.nl/wp-content/uploads/2023/11/screen6.jpg)
+![screen 6](http://aquapoeder.nl/wp-content/uploads/screen6.jpg)
 
 Tijdens het uploaden knipperen er verschillende LEDjes op het board en daarna start het programma automatisch.<br>
 Als het goed is, knippert er nu midden op het board een blauwe LED.
