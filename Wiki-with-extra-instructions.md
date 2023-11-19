@@ -12,7 +12,7 @@ So the first step is to update _apt_ with ;
 
 You should see something like this ;
 
-![](http://home.planet.nl/~loon0781/extra/pi1.jpg)
+![](http://test.aquapoeder.nl/pi1.jpg)
 
 The second step is to really install the apache2 server with ;
 * `sudo apt install apache2 -y`
@@ -24,7 +24,7 @@ One can verify the installation by going to the directory that holds the main HT
 
 You should see something like this ;
 
-![](http://home.planet.nl/~loon0781/extra/pi4.jpg)
+![](http://test.aquapoeder.nl/pi4.jpg)
 
 The next steps are really about the problem that I had and it's about the access to the files in /var
 There is a text in the index file that points to this problem ;
@@ -42,7 +42,7 @@ So the trick was to use the following command ;
 * `sudo -s`
 
 You should see something like this ;
-![](http://home.planet.nl/~loon0781/extra/pi5.jpg)
+![](http://test.aquapoeder.nl/pi5.jpg)
 
 And ;
 
