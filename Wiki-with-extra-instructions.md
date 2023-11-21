@@ -41,7 +41,7 @@ The page that I used implied that I had access to the directory but I wasn't abl
 So the trick was to use the following command ;
 * `sudo -s`
 
-You should see something like this ;<br>
+You should see something like this ;<br><br>
 ![](http://test.aquapoeder.nl/pi5.jpg)
 
 And ;
