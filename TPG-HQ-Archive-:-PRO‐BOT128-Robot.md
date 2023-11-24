@@ -1,7 +1,7 @@
 ### Dit is een pagina over mijn ervaringen met de PRO-BOT 128 robot
 
   Als eerste heb ik even op gekeken op Google of dat er nog informatie was te vinden over deze 'oude' robot.<br>
-  Op een pagina van Conrad was gelukkig nog vanalles te vinden;<br>
+  Op een pagina van Conrad was gelukkig nog vanalles te vinden ;<br>
 
 > De als bouwpakket verkrijgbare robot Pro-Bot128 is het ideale uitgangspunt om,<br>
 > kennis te maken met de thema's elektronica, mechanica en programmeren.<br>
