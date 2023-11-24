@@ -1,5 +1,5 @@
 ### Dit is een pagina over mijn ervaringen met de PRO-BOT 128 robot
-<br>
+
   Als eerste heb ik even op gekeken op Google of dat er nog informatie was te vinden over deze 'oude' robot.<br>
   Op een pagina van Conrad was gelukkig nog vanalles te vinden;<br><br>
 
