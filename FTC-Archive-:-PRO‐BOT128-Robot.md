@@ -1,0 +1,12 @@
+# Dit is een pagina over mijn ervaringen met de PRO-BOT 128 robot
+
+  Als eerste heb ik even op gekeken op Google of dat er nog
+  informatie was te vinden over deze 'oude' robot.
+  Op een pagina van Conrad was gelukkig nog vanalles te vinden;
+De als bouwpakket verkrijgbare robot Pro-Bot128 is het ideale uitgangspunt
+om kennis te maken met de thema's elektronica, mechanica en programmeren. 
+Daardoor is het zeer geschikt voor schoolopleidingen bijscholing. 
+Het brein van de robot is een „C-Control Pro Mega128“ die voldoende 
+geheugencapaciteit en snelheid heeft, ook voor complexe taken.
+  
+
