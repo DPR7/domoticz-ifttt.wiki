@@ -9,5 +9,8 @@
 > Het brein van de robot is een „C-Control Pro Mega128“ die voldoende geheugencapaciteit en snelheid heeft,<br>
 > ook voor complexe taken.<br>
 
+Onder Documenten en download vond ik in ieder geval een handleiding.
+
+
   
 
