@@ -1,5 +1,7 @@
 ### Dit is een pagina over mijn ervaringen met de Arexx arduino robot
 
+![Arexx AAR arduino robot](http://aquapoeder.nl/wp-content/uploads/robot1s.jpg)
+
 Voor diegene die niet bekend zijn met processoren eerst even de origine inleiding  : 
 
    > Arduino is een open source singleboard microcontroller en
