@@ -14,8 +14,4 @@ De juiste software kon ik wat later ook downloaden via [deze](http://nmp24.de/?R
 
 Helaas kom ik er achter dat de driver die hoort bij de speciale programmeerkabel heel oud is.<br>
 Hij is gemaakt om te werken onder Windows XP of Vista.<br>
-Gelukkig werkt m'n oude PC nog steeds en daar werkt de driver wel goed. 
-
-
-  
-
+Gelukkig werkt m'n oude PC nog steeds en daarmee ga ik verder met het installeren.<br>
