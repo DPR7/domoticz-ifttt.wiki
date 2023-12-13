@@ -10,6 +10,7 @@
 > ook voor complexe taken.<br>
 
 Onder **Documenten en download** vond ik in ieder geval een handleiding.<br>
+Deze bevat een heel berg aan informatie en zo kom ik weer iets verder.<br>
 De juiste software kon ik wat later ook downloaden via [deze](http://nmp24.de/?Robots:PRO-BOT128) pagina.
 
 Helaas kom ik er achter dat de driver die hoort bij de speciale programmeerkabel heel oud is.<br>
