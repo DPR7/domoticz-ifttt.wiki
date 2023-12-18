@@ -4,6 +4,7 @@
 <br>
 
   Als eerste heb ik even op gekeken op Google of dat er nog informatie was te vinden over deze 'oude' robot.<br>
+
   Op een pagina van [Conrad](https://www.conrad.be/nl/p/c-control-pro-bot128-robot-bouwpakket-startset-190406.html#productDownloads) was gelukkig nog vanalles te vinden ;<br>
 
 > De als bouwpakket verkrijgbare robot Pro-Bot128 is het ideale uitgangspunt om,<br>
