@@ -18,8 +18,9 @@ Hij is gemaakt om te werken onder Windows XP of Vista.<br>
 Gelukkig werkt m'n oude PC nog steeds en daarmee ga ik verder met het installeren.<br><br>
 ![pro-bot128 driver](http://test.aquapoeder.nl/robot21a.jpg)
 <br>
-Vervolgens ga ik verder met de basis software die bij de processor hoort.<br>
+Vervolgens ga ik verder met de basis software die bij de processor hoort.<br><br>
 ![pro-bot128 pakket](http://test.aquapoeder.nl/robot2s1.jpg)
-<br>
+<br><br>
+Om verder te gaan, volg ik de stappen uit de meegeleverde manuals.<br>
 
 
