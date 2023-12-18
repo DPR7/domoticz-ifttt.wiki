@@ -1,9 +1,8 @@
 ### Dit is een pagina over mijn ervaringen met de PRO-BOT 128 robot
 <br>
-
 ![pro-bot2 robots](http://test.aquapoeder.nl/robot2s.jpg)
-
 <br>
+
   Als eerste heb ik even op gekeken op Google of dat er nog informatie was te vinden over deze 'oude' robot.<br>
   Op een pagina van [Conrad](https://www.conrad.be/nl/p/c-control-pro-bot128-robot-bouwpakket-startset-190406.html#productDownloads) was gelukkig nog vanalles te vinden ;<br>
 
