@@ -26,9 +26,9 @@ Gelukkig werkt m'n oude PC nog steeds en daarmee ga ik verder met het installere
 Vervolgens ga ik verder met de basis software die bij de processor hoort.<br><br>
 ![pro-bot128 driver](http://test.aquapoeder.nl/robot2s1.jpg)
 <br><br>
-Om verder te gaan, volg ik de stappen uit de meegeleverde manuals vanaf pagina 41. Daarbij let ik wel even op dit detail ;<br><br>
-![pro-bot128 readme](http://test.aquapoeder.nl/robot2s3a.jpg)<br>
+Om verder te gaan, volg ik de stappen uit de meegeleverde manuals vanaf pagina 41. <br>
+![pro-bot128 readme](http://test.aquapoeder.nl/robot2f4a.jpg)<br>
 <br>
-
-
-
+Verder is het handig om dit in de gaten te houden ;<br><br>
+![pro-bot128 driver2](http://test.aquapoeder.nl/robot2s3a.jpg)<br>
+<br>
