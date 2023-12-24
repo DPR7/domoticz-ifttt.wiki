@@ -35,5 +35,5 @@ Verder is het handig om dit in de gaten te houden ;<br><br>
 ![pro-bot128 driver2](http://test.aquapoeder.nl/robot2s3a.jpg)<br>
 <br>
 * Zie ` Computer \ Configuratiescherm \ Systeem en onderhoud \ `<br>
-      `Systeem \ Apparaatbeheer \ Poorten`<br>
+> `Systeem \ Apparaatbeheer \ Poorten`<br>
       
