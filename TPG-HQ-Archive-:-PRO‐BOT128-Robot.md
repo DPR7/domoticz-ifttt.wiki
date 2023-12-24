@@ -21,7 +21,7 @@ De juiste software kon ik wat later ook downloaden via [deze](http://nmp24.de/?R
 Helaas kom ik er achter dat de driver die hoort bij de speciale programmeerkabel heel oud is.<br>
 Hij is gemaakt om te werken onder Windows XP of Vista.<br>
 Gelukkig werkt m'n oude PC nog steeds en daarmee ga ik verder met het installeren.<br>
-Wel word aangeven dat je kabel <b>NIET</b> moet aansluit voor het installeren. <br><br>
+Wel word aangeven dat je kabel <b>NIET</b> moet aansluit voor het installeren. *<br><br>
 ![pro-bot128 driver](http://test.aquapoeder.nl/robot21a.jpg)
 <br><br>
 Vervolgens ga ik verder met de basis software die bij de processor hoort.<br>
@@ -34,3 +34,4 @@ Om verder te gaan, volg ik de stappen uit de meegeleverde manuals vanaf pagina 4
 Verder is het handig om dit in de gaten te houden ;<br><br>
 ![pro-bot128 driver2](http://test.aquapoeder.nl/robot2s3a.jpg)<br>
 <br>
+* Zie `Configuratiescherm \ Systeem en onderhoud \ Systeem`
