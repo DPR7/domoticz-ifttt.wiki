@@ -42,5 +42,7 @@ Verder is het handig om dit in de gaten te houden ;<br><br>
 In de instructie staat een stukje over het instellen van de COM poort.<br>
 Om dat mogelijk te maken dien je de Robot te voeden met 4 batterijen.<br>
 Daarna koppel je het snoertje met 't <b>NOKJE</b> naar links<br>
-In de software **OPEN** je 
+En dan schakel je de robot aan terwijl je het linker knopje indrukt<br>
+In de software **OPEN** je de tweede tab<br><br>
+![pro-bot128 driver2](http://test.aquapoeder.nl/robot2f5a.jpg)<br>
       
