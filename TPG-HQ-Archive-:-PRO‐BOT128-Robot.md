@@ -48,6 +48,11 @@ In de software **OPEN** je de tweede tab en daar kies je een andere poort<br><br
 
 Helaas ging het kennismaken bij mijn kit niet zo 1 2 3 en na <br>
 een uurtje zoeken, lukte het met wat andere instellingen ;<br>
+![pro-bot128 driver2](http://test.aquapoeder.nl/robot2f2a.jpg)<br>
+
+Deze dien je in te stellen in windows onder `Poorten / Poortinstellingen`
+en in de software onder `Options / IDE / Terminal`
+
 
 
 
