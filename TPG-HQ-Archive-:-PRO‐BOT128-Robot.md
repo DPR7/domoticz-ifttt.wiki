@@ -28,8 +28,7 @@ Vervolgens ga ik verder met de basis software die bij de processor hoort.<br>
 Je kunt daarbij het beste gewoon elke keer bevestigen.<br><br>
 ![pro-bot128 driver](http://test.aquapoeder.nl/robot2s1.jpg)
 <br><br>
-Om verder te gaan, volg ik de stappen uit de meegeleverde manuals vanaf pagina 41. <br>
-De <br>
+Om verder te gaan, volg ik de stappen uit de meegeleverde manuals vanaf pagina 41. <br><br>
 ![pro-bot128 readme](http://test.aquapoeder.nl/robot2f4a.jpg)<br>
 <br>
 Verder is het handig om dit in de gaten te houden ;<br><br>
