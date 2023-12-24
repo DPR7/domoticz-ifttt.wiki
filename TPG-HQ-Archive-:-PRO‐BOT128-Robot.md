@@ -34,6 +34,6 @@ Om verder te gaan, volg ik de stappen uit de meegeleverde manuals vanaf pagina 4
 Verder is het handig om dit in de gaten te houden ;<br><br>
 ![pro-bot128 driver2](http://test.aquapoeder.nl/robot2s3a.jpg)<br>
 <br>
-* Zie ` Computer \ Configuratiescherm \ Systeem en onderhoud \ /`<br><br>
-      ' Systeem \ Apparaatbeheer \ Poorten`
+* Zie ` Computer \ Configuratiescherm \ Systeem en onderhoud \ `<br>
+      `Systeem \ Apparaatbeheer \ Poorten`<br>
       
