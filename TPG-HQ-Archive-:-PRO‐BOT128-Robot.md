@@ -53,6 +53,9 @@ een uurtje zoeken, lukte het met wat andere instellingen ;<br><br>
 Deze dien je in te stellen in windows onder `Poorten / Poortinstellingen`<br>
 en in de software onder `Options / IDE / Terminal`<br>
 Zet dat vast met **OK** en je kunt het testen met **C-Control Test**<br>
+<br>
+Ook hier heb ik wat dingen aangepast ; <br><br>
+![pro-bot128 config 3](http://test.aquapoeder.nl/robot2f6a.jpg)<br>
 
 
 
