@@ -36,4 +36,10 @@ Verder is het handig om dit in de gaten te houden ;<br><br>
 <br>
 * Zie ` Computer \ Configuratiescherm \ Systeem en onderhoud \ `<br>
 >   `Systeem \ Apparaatbeheer \ Poorten`<br><br>
+
+### Opstarten
+
+In de instructie staat een stukje over het instellen van de COM poort.<br>
+Om dat mogelijk te maken dien je de Robot te voeden met 4 batterijen.<br>
+Daarna koppel je het snoertje met <b>NOKJE</b> naar links en
       
