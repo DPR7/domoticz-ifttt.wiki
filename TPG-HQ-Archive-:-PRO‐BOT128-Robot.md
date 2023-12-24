@@ -51,7 +51,8 @@ een uurtje zoeken, lukte het met wat andere instellingen ;<br><br>
 ![pro-bot128 driver2](http://test.aquapoeder.nl/robot2f2a.jpg)<br>
 
 Deze dien je in te stellen in windows onder `Poorten / Poortinstellingen`<br>
-en in de software onder `Options / IDE / Terminal`
+en in de software onder `Options / IDE / Terminal`<br>
+Zet dat vast met OK
 
 
 
