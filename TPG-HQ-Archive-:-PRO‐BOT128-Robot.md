@@ -44,7 +44,7 @@ Om dat mogelijk te maken dien je de Robot te voeden met 4 batterijen.<br>
 Daarna koppel je het snoertje met 't <b>NOKJE</b> naar links<br>
 En dan schakel je de robot aan terwijl je het **linker** knopje indrukt<br>
 In de software **OPEN** je de tweede tab en daar kies je een andere poort<br><br>
-![pro-bot128 driver2](http://test.aquapoeder.nl/robot2f5a.jpg)<br><br>
+![pro-bot128 driver2](http://test.aquapoeder.nl/robot2f5a.jpg)<br>
 
 Helaas ging het kennismaken bij mijn kit niet zo 1 2 3 en na <br>
 een uurtje zoeken, lukte het met wat andere instellingen ;<br>
