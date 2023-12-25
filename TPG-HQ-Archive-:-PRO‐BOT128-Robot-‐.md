@@ -59,7 +59,7 @@ Ook hier heb ik wat dingen aangepast ; <br><br>
 
 ### Beginnen
 
-Na alle voorbereidingen was ik klaar voor het eerste programma.
+Na alle voorbereidingen was ik klaar voor het eerste programma.<br>
 Zoals verwacht, zou dat via **Open** en het kiezen de juiste mappen gaan.
 
 
