@@ -55,7 +55,14 @@ en in de software onder `Options / IDE / Terminal`<br>
 Zet dat vast met **OK** en je kunt het testen met **C-Control Test**<br>
 <br>
 Ook hier heb ik wat dingen aangepast ; <br><br>
-![pro-bot128 config 3](http://test.aquapoeder.nl/robot2f6a.jpg)<br>
+![pro-bot128 config 3](http://test.aquapoeder.nl/robot2f6a.jpg)<br><hr>
+
+### Beginnen
+
+Na alle voorbereidingen was ik klaar voor het eerste programma.
+Zoals verwacht, zou dat via **Open** en het kiezen de juiste mappen gaan.
+
+
 
 
 
