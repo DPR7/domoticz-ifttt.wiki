@@ -63,7 +63,7 @@ Na alle voorbereidingen was ik klaar voor het eerste programma.<br>
 Zoals verwacht, zou dat via **Open** en het kiezen de juiste mappen gaan,<br>
 maar nu gaat het om een project dat je opend via de tweede tab ;<br><br>
 ![pro-bot128 config 3](http://test.aquapoeder.nl/robot2-31a.jpg)<br>
-Via explorer ga je dan naar de eerder aangeven directory en kies je bij ' Doorbell '
+Via explorer ga je dan naar de eerder aangeven directory en kies je bij ' Doorbell '<br><br>
 ![pro-bot128 config 3](http://test.aquapoeder.nl/robot2-32a.jpg)<br>
 
 
