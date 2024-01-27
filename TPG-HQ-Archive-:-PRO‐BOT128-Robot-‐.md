@@ -66,7 +66,7 @@ maar nu gaat het om een project dat je opend via de tweede tab ;<br><br>
 Via explorer ga je dan naar de eerder aangeven directory en kies je bv. ' Doorbell '<br><br>
 ![pro-bot128 config 3](http://test.aquapoeder.nl/robot2-32a.jpg)<br><br>
 Na het laden, moet het programma omgezet worden. ( compile )<br>
-Dit doe je met **F7** of het pijltje icon<br><br>
+Dit doe je met **F9** of het pijltje icon<br><br>
 
 
 
