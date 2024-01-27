@@ -56,7 +56,7 @@ Zet dat vast met **OK** en je kunt het testen met **C-Control Test**<br>
 <br>
 Ook hier heb ik wat dingen aangepast ; <br><br>
 ![pro-bot128 config 3](http://test.aquapoeder.nl/robot2f6a.jpg)<br><hr>
-
+>>
 ### Beginnen
 
 Na alle voorbereidingen was ik klaar voor het eerste programma<br>
