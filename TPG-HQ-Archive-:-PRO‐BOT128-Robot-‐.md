@@ -36,7 +36,9 @@ Verder is het handig om dit in de gaten te houden ;<br><br>
 <br>
 * Zie ` Computer \ Configuratiescherm \ Systeem en onderhoud \ `<br>
 >   `Systeem \ Apparaatbeheer \ Poorten`<br><br>
+
 >>
+
 ### Opstarten
 
 In de instructie staat een stukje over het instellen van de COM poort<br>
