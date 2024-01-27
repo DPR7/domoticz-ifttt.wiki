@@ -39,15 +39,15 @@ Verder is het handig om dit in de gaten te houden ;<br><br>
 >>
 ### Opstarten
 
-In de instructie staat een stukje over het instellen van de COM poort.<br>
-Om dat mogelijk te maken dien je de Robot te voeden met 4 batterijen.<br>
+In de instructie staat een stukje over het instellen van de COM poort<br>
+Om dat mogelijk te maken dien je de Robot te voeden met 4 batterijen<br>
 Daarna koppel je het snoertje met 't <b>NOKJE</b> naar links<br>
 En dan schakel je de robot aan terwijl je het **linker** knopje indrukt<br>
 In de software **OPEN** je de tweede tab en daar kies je een andere poort<br><br>
 ![pro-bot128 driver2](http://test.aquapoeder.nl/robot2f5a.jpg)<br>
 
-Helaas ging het kennismaken bij mijn kit niet zo 1 2 3 en na <br>
-een uurtje zoeken, lukte het met wat andere instellingen ;<br><br>
+Helaas ging het kennismaken bij mijn kit niet zo 1 2 3 en na een uurtje zoeken, <br>
+lukte het met wat andere instellingen ;<br><br>
 ![pro-bot128 driver2](http://test.aquapoeder.nl/robot2f2a.jpg)<br>
 
 Deze dien je in te stellen in windows onder `Poorten / Poortinstellingen`<br>
@@ -59,13 +59,13 @@ Ook hier heb ik wat dingen aangepast ; <br><br>
 
 ### Beginnen
 
-Na alle voorbereidingen was ik klaar voor het eerste programma.<br>
+Na alle voorbereidingen was ik klaar voor het eerste programma<br>
 Zoals verwacht, zou dat via **Open** en het kiezen de juiste mappen gaan,<br>
 maar nu gaat het om een project dat je opend via de tweede tab ;<br><br>
 ![pro-bot128 config 3](http://test.aquapoeder.nl/robot2-31a.jpg)<br><br>
 Via explorer ga je dan naar de eerder aangeven directory en kies je bv. ' Doorbell '<br><br>
 ![pro-bot128 config 3](http://test.aquapoeder.nl/robot2-32a.jpg)<br><br>
-Na het laden, moet het programma omgezet worden. ( compile )<br>
+Na het laden, moet het programma omgezet worden ( compile )<br>
 Dit doe je met **F9** of het pijltje icon<br><br>
 
 
