@@ -37,7 +37,8 @@ Verder is het handig om dit in de gaten te houden ;<br><br>
 * Zie ` Computer \ Configuratiescherm \ Systeem en onderhoud \ `<br>
 >   `Systeem \ Apparaatbeheer \ Poorten`<br><br>
 
->>
+
+***
 
 ### Opstarten
 
