@@ -1,4 +1,4 @@
-## Dit is een pagina over mijn ervaringen Budget laser
+### Dit is een pagina over mijn ervaringen Budget laser
 
 De laser maakt gebruik van vectoren. Een vector is een bestand waarin de coördinaten staan beschreven hoe een laser moet snijden. 
 Dit kan met verschillende software worden gemaakt. Vaak gebruiken wij Adobe Illustrator,
