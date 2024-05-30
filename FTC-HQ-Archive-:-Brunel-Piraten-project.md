@@ -36,7 +36,7 @@ Via dat linkje kom je terecht op een pagina waarop wat simpele **voorbeelden**.<
 Vanuit die voorbeelden ben ik gestart met het testen van het **driver** board.<br><br>
 ![programma 1](http://test.aquapoeder.nl/tpgreview36.jpg)<br><br>
 Om extra aan te geven wat de Microbit zou moeten doen, voegde ik dit toe ;<br>
-![programma 2](http://test.aquapoeder.nl/tpg37.jpg)
+![programma 2](http://test.aquapoeder.nl/tpgrev37.jpg)
 
 
 
