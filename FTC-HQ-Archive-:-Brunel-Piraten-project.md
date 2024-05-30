@@ -13,3 +13,6 @@ Daar vond ik de volgende informatie ; <br>
 >die een ingebouwde beveiliging heeft tegen kortsluitingen, <br>
 >overspanning en thermische beveiliging.<br>
 
+***
+## Voorbereidingen
+
