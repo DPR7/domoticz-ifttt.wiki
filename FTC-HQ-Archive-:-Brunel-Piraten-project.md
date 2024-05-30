@@ -20,10 +20,10 @@ Daar vond ik de volgende informatie ; <br>
 
 Om programma's te schrijven voor het board in de **Makecode** software,<br>
 dien je een Microbit Uitbreiding ( **extensie** ) te installeren.<br>
-Dit gaat via ; Uitbreidingen > _Kintronik_ <br>
+Dit gaat via ; Uitbreidingen > _Kintronik_ <br><br>
 ![](http://test.aquapoeder.nl/tpgrev33.jpg) <br><br>
-In het venster ga je zoeken naar kintronik<br>
-![kintronic](http://test.aquapoeder.nl/tpgrev34.jpg)<br>
+In het venster ga je zoeken naar kintronik<br><br>
+![kintronic](http://test.aquapoeder.nl/tpgrev34.jpg)<br><br>
 
 
 
