@@ -29,7 +29,7 @@ Vervolgens klik je op de volgende **optie** ;<br><br>
 In het menu zie je nu een extra optie ;<br><br>
 ![kintronic](http://test.aquapoeder.nl/tpgrev36.jpg)<br><br>
 
-### Eerste programma<br><br
+### Eerste programma<br><br>
 
 In het voorlaatste plaatje zie je ook de optie **Learn more** staan.<br>
 Via dat linkje kom je terecht op een pagina waarop wat simpele **voorbeelden** staan.<br>
