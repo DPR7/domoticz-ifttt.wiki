@@ -40,8 +40,10 @@ Om extra aan te geven wat de Microbit zou moeten doen, voegde ik dit toe ;<br><b
 ***
 
 ### Derde programma<br>
-Op de piratenboot waren ook een aantal LED aangesloten.<br>
-De groene kreeg ik aan de gang met deze routine ;<br>
+Op de piratenboot waren ook een aantal LEDs aangesloten.<br>
+De groene kreeg ik aan de gang door deze vervolgstappen;<br>
+![programma 3](http://test.aquapoeder.nl/tpgrev38.jpg)
+
 
 
 
