@@ -12,7 +12,8 @@ Daar vond ik de volgende informatie ; <br>
 >De plaat is gebaseerd op de DRV8833- motordriver-IC, <br>
 >die een ingebouwde beveiliging heeft tegen kortsluitingen, <br>
 >overspanning en thermische beveiliging.<br>
-![](http://test.aquapoeder.nl/tpg-review3-1.jpg)
+
+![](http://test.aquapoeder.nl/tpgreview31.jpg)
 ***
 ### Voorbereidingen
 
