@@ -17,7 +17,6 @@ Daar vond ik de volgende informatie ; <br>
 ![](http://test.aquapoeder.nl/tpgreview32.jpg)
 ***
 ### Voorbereidingen
-
 Om programma's te schrijven voor het board in de **Makecode** software,<br>
 dien je een Microbit Uitbreiding ( **extensie** ) te installeren.<br>
 Dit gaat via ; Uitbreidingen > _Kintronik_ <br><br>
@@ -27,7 +26,8 @@ In het venster ga je zoeken naar kintronik<br><br>
 Vervolgens klik je op de volgende **optie** ;<br><br>
 ![kintronic](http://test.aquapoeder.nl/tpgrev35.jpg)<br><br>
 In het menu zie je nu een extra optie ;<br><br>
-![kintronic](http://test.aquapoeder.nl/tpgrev36.jpg)<br><br>
+![kintronic](http://test.aquapoeder.nl/tpgrev36.jpg)
+***
 
 ### Eerste programma<br><br>
 
