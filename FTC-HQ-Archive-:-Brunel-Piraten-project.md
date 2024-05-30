@@ -3,6 +3,7 @@
 Om te beginnen heb ik voorzichtig gekeken naar de binnenkant van de boot.<br>
 Daar zat een printje in dat zorgde voor de aandrijving van de motoren.<br>
 Het zou gaan om een Motor Driver Board V2.0 van _Kitronik_ met Edge Connector.<br>
+![](http://test.aquapoeder.nl/tpgreview31.jpg)
 <br>
 Even zoeken op google en toen belande ik op deze [pagina](https://kitronik.co.uk/products/5620-motor-driver-board-for-the-bbc-microbit-v2)<br>
 Daar vond ik de volgende informatie ; <br>
@@ -13,7 +14,7 @@ Daar vond ik de volgende informatie ; <br>
 >die een ingebouwde beveiliging heeft tegen kortsluitingen, <br>
 >overspanning en thermische beveiliging.<br>
 
-![](http://test.aquapoeder.nl/tpgreview31.jpg)
+![](http://test.aquapoeder.nl/tpgreview32.jpg)
 ***
 ### Voorbereidingen
 
