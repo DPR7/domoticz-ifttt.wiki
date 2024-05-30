@@ -24,6 +24,10 @@ Dit gaat via ; Uitbreidingen > _Kintronik_ <br><br>
 ![](http://test.aquapoeder.nl/tpgrev33.jpg) <br><br>
 In het venster ga je zoeken naar kintronik<br><br>
 ![kintronic](http://test.aquapoeder.nl/tpgrev34.jpg)<br><br>
+Vervolgens klik je op de volgende optie ;<br><br>
+![kintronic](http://test.aquapoeder.nl/tpgrev34.jpg)<br><br>
+
+
 
 
 
