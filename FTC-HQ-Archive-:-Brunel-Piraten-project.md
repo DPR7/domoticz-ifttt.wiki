@@ -17,7 +17,7 @@ Daar vond ik de volgende informatie ; <br>
 ***
 ### Voorbereidingen
 
-Om programma's te schrijven voor het board in de Makecode software,<br>
+Om programma's te schrijven voor het board in de **Makecode** software,<br>
 dien je een Microbit Uitbreiding ( **extensie** ) te installeren.<br>
 Dit gaat via ; Uitbreidingen > _Kintronik_ 
 
