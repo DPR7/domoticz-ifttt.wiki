@@ -37,11 +37,12 @@ Vanuit die voorbeelden ben ik gestart met het testen van het **driver** board.<b
 ![programma 1](http://test.aquapoeder.nl/tpgreview36.jpg)<br><br>
 Om extra aan te geven wat de Microbit zou moeten doen, voegde ik dit toe ;<br><br>
 ![programma 2](http://test.aquapoeder.nl/tpgrev37.jpg)<br>
+Je kunt op dezelfde manier ook de tweede motor aansturen.<br>
 ***
 
 ### Derde programma<br>
 Op de piratenboot waren ook een aantal LEDs aangesloten.<br>
-De groene kreeg ik aan de gang door deze vervolgstappen;<br>
+De groene kreeg ik aan de gang door deze vervolgstappen;<br><br>
 ![programma 3](http://test.aquapoeder.nl/tpgrev38.jpg)
 
 
