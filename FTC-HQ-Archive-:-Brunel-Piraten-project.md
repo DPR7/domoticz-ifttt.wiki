@@ -14,5 +14,5 @@ Daar vond ik de volgende informatie ; <br>
 >overspanning en thermische beveiliging.<br>
 
 ***
-## Voorbereidingen
+### Voorbereidingen
 
