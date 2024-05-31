@@ -1,4 +1,5 @@
 ### Dit is een pagina over mijn ervaringen met de Piraten boot
+![afbeelding 1](http://test.aquapoeder.nl/tpgrev1.jpg)
 
 Om te beginnen heb ik voorzichtig gekeken naar de binnenkant van de boot.<br>
 Daar zat een printje in dat zorgde voor de aandrijving van de motoren.<br>
