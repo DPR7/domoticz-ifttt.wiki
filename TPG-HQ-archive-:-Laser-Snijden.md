@@ -1,4 +1,4 @@
-### Dit is een pagina over mijn ervaringen Budget laser
+### Dit is een pagina over mijn ervaringen met de Budget laser
 
 We gaan de basisprincipes van het lasersnijden bespreken. Een deel zal technisch zijn en een deel creatief. 
 Het technische gedeelte heb je nodig om juist gebruik te kunnen maken van de laser en alle mogelijkheden optimaal te kunnen benutten. 
