@@ -36,5 +36,4 @@ These are the game settings that I used ;
 * Stretch bezels off
 * Graphics backend auto
 
-__
-Hope you'll enjoy those great games from the eighties..
+_Hope you'll enjoy those great games from the eighties.._
