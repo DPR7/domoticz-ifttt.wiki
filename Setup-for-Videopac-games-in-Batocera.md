@@ -14,16 +14,11 @@ I started with the wiki that told me these things ; #1 <br>
 
 OK, I might need some roms for it..
 
-As a second step I found this information ; #2 https://wiki.batocera.org/troubleshooting
+As a second step I found this information ; <br>#2 https://wiki.batocera.org/troubleshooting<br>
+So let's go and look at the log files ; >> Missing rom #1<br>
+Using google I found the right files on this Batocera + github ; <br>https://github.com/BatoceraPLUS/Batocera.PLUS-bios<br>
+So downloaded them. Copied them on the memory stick and used F1 to start the transfer tool..<br>
 
-So let's go and look at the log files ; >> Missing rom #1
-
-Using google I found the right files on this Batocera + github ; https://github.com/BatoceraPLUS/Batocera.PLUS-bios
-
-So downloaded them. Copied them on the memory stick and used F1 to start the transfer tool..
-
-The bios files are in ; share / system / userdata / bios
-
-Also, the roms should go in ; /userdata/roms/o2em
-
-These are the game settings that I used ;
+The bios files are in ; share / system / userdata / bios<br>
+Also, the roms should go in ; /userdata/roms/o2em<br>
+These are the game settings that I used ;<br>
