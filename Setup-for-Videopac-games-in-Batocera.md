@@ -1,13 +1,29 @@
 I was watching some video's about retro gaming and starting testing with a <br>
-Raspberry PI and some old computers of mine..<br><br>
+Raspberry PI and some old computers of mine..<br>
 
 There were several videos on Retropie and I got that working OK pretty easy.<br>
 
 After that I started on testing the dual core PC ' s and Batocera.It was pretty<br>
- easy to download nice installation packs and install theme by using PI installer V1.7.2<br><br>
+ easy to download nice installation packs and install theme by using PI installer V1.7.2<br>
 
 And finding roms packs for systems like the Nintendo ES was also working.<br>
 
 There was trouble when I started to test games for the Videopac console.<br>
 I started with the wiki that told me these things ; #1 <br>
 [text: #1](https://wiki.batocera.org/systems:videopacplus)
+
+OK, I might need some roms for it..
+
+As a second step I found this information ; #2 https://wiki.batocera.org/troubleshooting
+
+So let's go and look at the log files ; >> Missing rom #1
+
+Using google I found the right files on this Batocera + github ; https://github.com/BatoceraPLUS/Batocera.PLUS-bios
+
+So downloaded them. Copied them on the memory stick and used F1 to start the transfer tool..
+
+The bios files are in ; share / system / userdata / bios
+
+Also, the roms should go in ; /userdata/roms/o2em
+
+These are the game settings that I used ;
