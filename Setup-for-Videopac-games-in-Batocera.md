@@ -19,6 +19,18 @@ So let's go and look at the log files ; >> Missing rom #1<br>
 Using google I found the right files on this Batocera + github ; <br>https://github.com/BatoceraPLUS/Batocera.PLUS-bios<br><br>
 So downloaded them. Copied them on the memory stick and used F1 to start the transfer tool..<br>
 
-The bios files are in ; share / system / userdata / bios<br>
-Also, the roms should go in ; /userdata/roms/o2em<br>
-These are the game settings that I used ;<br>
+The bios files are in ; share / system / userdata / bios
+
+Also, the roms should go in ; /userdata/roms/o2em
+
+These are the game settings that I used ;
+* Game ratio 4/3
+* Video mode 640x480
+* Smooth games on
+* Rewind on
+* Auto save/load auto
+* Shaders set none
+* Integer scale off
+* Decoration none
+* Stretch bezels off
+* Graphics backend auto
