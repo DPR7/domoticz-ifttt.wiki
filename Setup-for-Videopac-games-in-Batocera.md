@@ -10,7 +10,7 @@ And finding roms packs for systems like the Nintendo ES was also working.<br>
 
 There was trouble when I started to test games for the Videopac console.<br>
 I started with the wiki that told me these things ; #1 <br>
-[text: #1](https://wiki.batocera.org/systems:videopacplus)
+https://wiki.batocera.org/systems:videopacplus
 
 OK, I might need some roms for it..
 
