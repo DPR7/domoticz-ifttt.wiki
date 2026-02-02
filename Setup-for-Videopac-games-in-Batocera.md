@@ -17,17 +17,6 @@ OK, I might need some roms for it..
 As a second step I found this information ; #2 <br>https://wiki.batocera.org/troubleshooting<br><br>
 So let's go and look at the log files ; >> Missing rom #1<br>
 
-Software ; <html>
-<body>
-<!--StartFragment-->
-Batocera LINUX ES V30 02/03/2021
---
-
-
-<!--EndFragment-->
-</body>
-</html>
-
 Using google I found the right files on this Batocera + github ; <br>https://github.com/BatoceraPLUS/Batocera.PLUS-bios<br><br>
 So downloaded them. Copied them on the memory stick and used F1 to start the transfer tool..<br>
 
