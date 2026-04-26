@@ -1,7 +1,7 @@
 Hi,
 
 I was trying to extent my Domoticz setup and found a php
-script that acts as an interface between Domoticz and IFTTT.
+script that acts as an interface between Domoticz and IFTTT.<br>
 In onder to get an active script it needs a webserver that
 includes php services. This is where Apache really started.
 
